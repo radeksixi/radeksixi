@@ -11,9 +11,9 @@ I’m **Sixi** — a career software engineer and **Security AI Architect** in L
 - **Sub-Millisecond Runtime Protection ([Sixi Protect](https://sixi.ai/en/protect/)):** 4-plane **Bounded-RSI** runtime firewall (`sixi-protectd v2.0.0`, `0.48 ms p50`) and 8 late-2026 swarm-defense modules (**M1–M8**) across LLM, SSE, MCP, A2A and L7 — closing the loop so every finding hardens production *(private R&D — available by arrangement)*.
 
 **14 years** of production **software & cloud engineering** (**Johnson Controls**, **Danone**, **Codit**) — orchestrating multi-agent engineering across **Microsoft Foundry, Google ADK, LangGraph, DeepAgents, Claude Code & Gemini** under deterministic security gates. *Why Sixi?* *Sīxī* (mindful flow) × Ticino (postal zone 6) × **Sixth Intelligence**.
-**Open to Senior/Principal roles in Security AI Architecture & Agentic AI** — Switzerland (remote/hybrid), EU & Canada (remote).
+**Open to Senior/Principal roles in Security AI Architecture & Agentic AI** — Switzerland (remote/hybrid), EU & Canada (remote). `46.17° N Locarno · 45.50° N Montréal` · *« Précision suisse · Esprit francophone. »* *(Working language: English · `sixi.ai` in EN / FR / DE / IT)*
 
-[sixi.ai](https://sixi.ai) · [Focus](https://sixi.ai/en/work/) · [Sixi Assure](https://sixi.ai/en/assure/) · [Sixi Protect](https://sixi.ai/en/protect/) · [Profile](https://sixi.ai/en/radek/) · [Writing & benchmarks](https://radeksixi.github.io) · [LinkedIn](https://www.linkedin.com/in/radekb/) · [contact@sixi.ai](mailto:contact@sixi.ai) · [X](https://x.com/radeksixi)
+[sixi.ai](https://sixi.ai) · [Français](https://sixi.ai/fr/) · [Focus](https://sixi.ai/en/work/) · [Sixi Assure](https://sixi.ai/en/assure/) · [Sixi Protect](https://sixi.ai/en/protect/) · [Profile](https://sixi.ai/en/radek/) · [Writing & benchmarks](https://radeksixi.github.io) · [LinkedIn](https://www.linkedin.com/in/radekb/) · [contact@sixi.ai](mailto:contact@sixi.ai) · [X](https://x.com/radeksixi)
 
 <a href="https://sixi.ai/en/protect/"><img src="assets/sixi-full-stack-overview-dark.png" alt="Sixi Lab R&amp;D Closed-Loop AI Agent Security Stack — 01 Attack &amp; Prove (sixi-scanner v1.5.0) → 02 Judge &amp; Calibrate (laya-as-judge, 0 output tokens) → 03 Defend &amp; Immunize (sixi-protectd v2.0.0): 185 → 0, 320 → 0, Turn 3 Crescendo, 20 / 20 benign (0.0% FPR), 0.48 ms p50" width="100%"></a>
 
