@@ -4,7 +4,6 @@
   <!-- Subtle header line -->
   <circle cx="21" cy="23" r="3" fill="#9a4526"/>
   <text x="30" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">SIDE PROJECTS &amp; LAB PROTOTYPES · AI AGENT SECURITY</text>
-  <text x="822" y="27" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="#9a4526">46.17° N LOCARNO · 45.50° N MONTRÉAL</text>
 
   <!-- Card 1: Sixi Assure -->
   <rect x="18" y="42" width="184" height="78" rx="9" fill="#ffffff" stroke="#dcd8cc"/>
