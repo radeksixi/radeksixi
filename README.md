@@ -27,7 +27,7 @@ Open to **Senior / Principal** roles in Security AI Architecture & Agentic AI �
 
 ### Lab prototypes & weekend hardware tinkering
 
-- **AI security experiments** *(notes on [sixi.ai](https://sixi.ai) / Sixi Lab R&D)* — **[Sixi Assure](https://sixi.ai/en/assure/)** (design-time agent inventory & handover prototype) and **[Sixi Protect](https://sixi.ai/en/protect/)** (experimental Go runtime firewall prototype).
+- **AI security experiments** *(notes on [sixi.ai](https://sixi.ai) / Sixi Lab R&D)* — **[Sixi Assure](https://sixi.ai/en/assure/)** (design-time agent inventory & handover prototype) and **[Sixi Protect](https://sixi.ai/en/protect/)** (experimental Go runtime guard prototype for AI agents).
 - **Off-grid LoRa & embedded** — **[sigillo](https://github.com/radeksixi/sigillo)** (`v1.1-rc`, 87-byte Ed25519 LoRa alerts), **[Faro](https://github.com/radeksixi/sixi-tdeck-plus)** (`v0.12.1`, LVGL 9 UI for T-Deck / T-Deck MAX), **[sixi-observer](https://github.com/radeksixi/sixi-observer)** & [upstream MeshCore PRs](https://github.com/meshcore-dev/MeshCore/pulls?q=is%3Apr+author%3Aradeksixi).
 
 ### Certifications & stack
