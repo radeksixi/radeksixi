@@ -1,10 +1,10 @@
 # Radek Brus
 
-**Security AI Architect & Senior Software Engineer** based in Locarno, Switzerland.
+**Principal AI Architect & Senior Software Engineer** based in Locarno, Switzerland — focus: Agentic AI & Agentic AI Security.
 
 14 years building production software and cloud platforms (**Johnson Controls**, **Danone**, **Codit**) — now focused on securing multi-agent AI systems, wire-level red-teaming, and practical engineering aligned with the EU AI Act.
 
-Open to **Senior / Principal** roles in Security AI Architecture & Agentic AI — Switzerland (remote/hybrid), Europe & Canada (remote). *(Working language: English)*
+Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI Security — Switzerland (remote/hybrid), Europe & Canada (remote). *(Working language: English)*
 
 [sixi.ai](https://sixi.ai) ([FR](https://sixi.ai/fr/)) · [Technical write-ups](https://radeksixi.github.io) · [LinkedIn](https://www.linkedin.com/in/radekb/) · [contact@sixi.ai](mailto:contact@sixi.ai)
 
