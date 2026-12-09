@@ -13,7 +13,7 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/github-strip-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/github-strip-light.svg">
-      <img alt="Personal AI security side projects and lab prototypes: Sixi Assure, sixi-scanner, laya-as-judge, Sixi Protect" src="assets/github-strip-light.svg" width="100%">
+      <img alt="Personal AI security side projects and lab prototypes: sixi-scanner, laya-as-judge, Sixi Protect" src="assets/github-strip-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -27,7 +27,7 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
 
 ### Lab prototypes & weekend hardware tinkering
 
-- **AI security experiments** *(notes on [sixi.ai](https://sixi.ai) / Sixi Lab R&D)* — **[Sixi Assure](https://sixi.ai/en/assure/)** (design-time agent inventory & handover prototype) and **[Sixi Protect](https://sixi.ai/en/protect/)** (experimental Go runtime guard prototype for AI agents).
+- **AI security experiments** *(notes on [sixi.ai](https://sixi.ai) / Sixi Lab R&D)* — **[Sixi Protect](https://sixi.ai/en/protect/)** (experimental Go runtime guard prototype for AI agents).
 - **Off-grid LoRa & embedded** — **[sigillo](https://github.com/radeksixi/sigillo)** (`v1.1-rc`, 87-byte Ed25519 LoRa alerts), **[Faro](https://github.com/radeksixi/sixi-tdeck-plus)** (`v0.12.1`, LVGL 9 UI for T-Deck / T-Deck MAX), **[sixi-observer](https://github.com/radeksixi/sixi-observer)** & [upstream MeshCore PRs](https://github.com/meshcore-dev/MeshCore/pulls?q=is%3Apr+author%3Aradeksixi).
 
 ### Certifications & stack
