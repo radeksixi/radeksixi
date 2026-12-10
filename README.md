@@ -4,7 +4,7 @@
 
 14 years building production software and cloud platforms (**Johnson Controls**, **Danone**, **Codit**) — now focused on securing multi-agent AI systems, wire-level red-teaming, and practical engineering aligned with the EU AI Act.
 
-Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI Security — Switzerland (remote/hybrid), Europe & Canada (remote). *(Working language: English)*
+Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI Security in Switzerland, Europe and Canada. *(Working language: English)*
 
 [sixi.ai](https://sixi.ai) ([FR](https://sixi.ai/fr/)) · [Technical write-ups](https://radeksixi.github.io) · [LinkedIn](https://www.linkedin.com/in/radekb/) · [contact@sixi.ai](mailto:contact@sixi.ai)
 
@@ -32,5 +32,5 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
 
 ### Certifications & stack
 
-- **Certified:** Microsoft Multi-Agent AI Solutions Expert (AI-500) · Azure Solutions Architect Expert · Azure Security Engineer · AWS Security Specialty.
+- **Certified:** Microsoft Certified: Multi-Agent AI Solutions Expert (AI-500), Azure Solutions Architect Expert and Azure Security Engineer Associate · AWS Certified Security – Specialty.
 - **Stack:** Go · Python · TypeScript · C++20/CUDA · C#/.NET · Azure / Foundry · Google ADK · LangGraph · MCP / A2A · AWS · GCP · Kubernetes · ESP32-S3 / LoRa.
