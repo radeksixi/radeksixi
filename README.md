@@ -21,7 +21,7 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
 ### Open-source side projects
 
 - **[sixi-scanner](https://github.com/radeksixi/sixi-scanner)** (`v1.7.0`, Go · [PyPI](https://pypi.org/project/sixi-scanner/) / MCP) — Zero-dependency CLI & GitHub Action for wire-level AI agent red-teaming (multi-turn Crescendo, MCP/A2A tool policies, SARIF).
-- **[laya-as-judge](https://github.com/radeksixi/laya-as-judge)** (`v1.2.0`, Python · [PyPI](https://pypi.org/project/laya-as-judge/)) — Local zero-output-token judge and fail-closed `ActionGate` middleware for FastMCP & LangGraph ([HF demo](https://huggingface.co/spaces/rbai86/laya-as-judge-demo)).
+- **[laya-as-judge](https://github.com/radeksixi/laya-as-judge)** (`v1.3.0`, Python · [PyPI](https://pypi.org/project/laya-as-judge/) · TypeScript SDK) — Air-gapped zero-output-token Decision, Judge, gateway routing (`ModelRouter`/`ToolRouter`, Envoy gRPC & MCP proxy) and fail-closed `ActionGate` control plane for FastMCP & LangGraph ([HF demo](https://huggingface.co/spaces/rbai86/laya-as-judge-demo)).
 - **[sixi-asi](https://github.com/radeksixi/sixi-asi)** (`v1.0.0`, C++20 / CUDA) — Zero-Python speculative-decoding server for hybrid MoE models on NVIDIA Jetson Thor & DGX Spark.
 - **[agent-redteam-benchmark](https://github.com/radeksixi/agent-redteam-benchmark)** — Reproducible 7-tool red-teaming benchmark on a live Azure agent (plus [`A2ATarget`](https://github.com/microsoft/PyRIT/pull/2771) merged into Microsoft PyRIT).
 
