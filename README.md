@@ -13,7 +13,7 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/github-strip-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/github-strip-light.svg">
-      <img alt="Personal AI security side projects and lab prototypes: sixi-scanner, laya-as-judge, Sixi Protect" src="assets/github-strip-light.svg" width="100%">
+      <img alt="Personal AI security side projects and lab projects: sixi-scanner, laya-as-judge, Sixi Protect" src="assets/github-strip-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -27,7 +27,8 @@ Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI
 
 ### Lab prototypes & weekend hardware tinkering
 
-- **AI security experiments** *(notes on [sixi.ai](https://sixi.ai) / Sixi Lab R&D)* — **[Sixi Protect](https://sixi.ai/en/protect/)** (experimental Go runtime guard prototype for AI agents).
+- **[Sixi Protect](https://sixi.ai/en/protect/)** *(weekend lab project, Go)* — watches AI agents from the side: reads a copy of the traffic at the AI gateway, or the agent's OpenTelemetry traces, and records what each agent did. It decides nothing and blocks nothing; it writes a tamper-evident ledger of facts and a periodic report ([field test on a Microsoft Foundry agent](https://radeksixi.github.io/one-poisoned-document-31-conversations-foundry-agent/)).
+- **[Sixi Assure](https://sixi-assure-1.web.app/)** *(lab project, free tool in the browser)* — architecture workbench for AI and agentic systems: draw or import an architecture (draw.io, Terraform, Mermaid, MCP / A2A, LangGraph) and deterministic rules check it for security and compliance gaps, with the most depth on Azure and agentic AI.
 - **Off-grid LoRa & embedded** — **[sigillo](https://github.com/radeksixi/sigillo)** (`v1.1-rc`, 87-byte Ed25519 LoRa alerts), **[Faro](https://github.com/radeksixi/sixi-tdeck-plus)** (`v0.12.1`, LVGL 9 UI for T-Deck / T-Deck MAX), **[sixi-observer](https://github.com/radeksixi/sixi-observer)** & [upstream MeshCore PRs](https://github.com/meshcore-dev/MeshCore/pulls?q=is%3Apr+author%3Aradeksixi).
 
 ### Certifications & stack
