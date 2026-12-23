@@ -2,7 +2,7 @@
 
 **Principal AI Architect & Senior Software Engineer** based in Locarno, Switzerland — focus: Agentic AI & Agentic AI Security.
 
-Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI Security in Switzerland, Europe and Canada. *(Working language: English)*
+Open to **Senior / Principal** roles in AI Architecture, Agentic AI & Agentic AI Security in Switzerland. *(Working language: English)*
 
 14 years building production software and cloud platforms (**Johnson Controls**, **Danone**, **Codit**). Now focused on three things: multi-agent AI platforms on Microsoft Foundry and Azure, tests that show whether their protections hold, and **AI factories**, in which AI agents develop software and fixed checks decide what is released.
 
