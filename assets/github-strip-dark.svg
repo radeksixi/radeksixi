@@ -1,37 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 136" width="840" height="136" role="img" aria-label="Personal AI security side projects and lab prototypes: 01 sixi-scanner (Red-Team) to 02 laya-as-judge (Judge) to 03 Sixi Protect (Monitoring)">
-  <rect x="0.5" y="0.5" width="839" height="135" rx="12" fill="#0d1117" stroke="#21262d"/>
-
-  <!-- Subtle header line -->
-  <circle cx="21" cy="23" r="3" fill="#f2a679"/>
-  <text x="30" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#8b949e">SIDE PROJECTS &amp; LAB PROTOTYPES · AI AGENT SECURITY</text>
-
-  <!-- Card 1: sixi-scanner -->
-  <rect x="18" y="42" width="252" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
-  <text x="30" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#5eead4">01 · RED-TEAM</text>
-  <rect x="186" y="50" width="74" height="16" rx="8" fill="#12272a" stroke="#25575b"/>
-  <text x="223" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#5eead4">OPEN SOURCE</text>
-  <text x="30" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">sixi-scanner</text>
-  <text x="30" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Go CLI · CI wire probes</text>
-
-  <!-- Arrow 1 -> 2 -->
-  <path d="M275 81 H288 M284 77 L289 81 L284 85" fill="none" stroke="#484f58" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Card 2: laya-as-judge -->
-  <rect x="293" y="42" width="253" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
-  <text x="305" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#5eead4">02 · JUDGE</text>
-  <rect x="462" y="50" width="74" height="16" rx="8" fill="#12272a" stroke="#25575b"/>
-  <text x="499" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#5eead4">OPEN SOURCE</text>
-  <text x="305" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">laya-as-judge</text>
-  <text x="305" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Python · 0-token policy gate</text>
-
-  <!-- Arrow 2 -> 3 -->
-  <path d="M551 81 H564 M560 77 L565 81 L560 85" fill="none" stroke="#484f58" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Card 3: Sixi Protect -->
-  <rect x="569" y="42" width="253" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
-  <text x="581" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#f2a679">03 · MONITORING</text>
-  <rect x="748" y="50" width="64" height="16" rx="8" fill="#2c1e18" stroke="#6e4433"/>
-  <text x="780" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#f2a679">PROTOTYPE</text>
-  <text x="581" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Sixi Protect</text>
-  <text x="581" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Go · watches agents, reports</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 140" width="840" height="140" role="img" aria-label="Open-source AI security tools and a lab project in build: 01 sixi-scanner (red-team), 02 laya-as-judge (judge), 03 AI Factory (AI agents develop sixi-scanner)">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="0.55" stop-color="#2dd4bf"/><stop offset="1" stop-color="#ff7a2f"/></linearGradient><clipPath id="r"><rect x="0.5" y="0.5" width="839" height="139" rx="12"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="839" height="139" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="0" y="0" width="840" height="4" fill="url(#g)" clip-path="url(#r)"/>
+<rect x="18" y="24" width="20" height="3" rx="1.5" fill="#ff7a2f"/>
+<text x="46" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#9aa4af">OPEN-SOURCE TOOLS &amp; LAB PROJECT · AI AGENT SECURITY</text>
+<rect x="18" y="46" width="258" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#5eead4">01 · RED-TEAM</text>
+<rect x="192" y="54" width="74" height="16" rx="8" fill="#12272a" stroke="#25575b"/>
+<text x="229" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#5eead4">OPEN SOURCE</text>
+<text x="30" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">sixi-scanner</text>
+<text x="30" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa4af">Go CLI · CI wire probes</text>
+<rect x="291" y="46" width="258" height="78" rx="9" fill="#161b22" stroke="#30363d"/>
+<text x="303" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#5eead4">02 · JUDGE</text>
+<rect x="465" y="54" width="74" height="16" rx="8" fill="#12272a" stroke="#25575b"/>
+<text x="502" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#5eead4">OPEN SOURCE</text>
+<text x="303" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">laya-as-judge</text>
+<text x="303" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa4af">Python · 0-token policy gate</text>
+<rect x="564" y="46" width="258" height="78" rx="9" fill="#161b22" stroke="#6e4433"/>
+<text x="576" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#ff9d66">03 · C# &amp; F# · .NET 11</text>
+<rect x="754" y="54" width="58" height="16" rx="8" fill="#2c1e18" stroke="#6e4433"/>
+<text x="783" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#ff9d66">IN BUILD</text>
+<text x="576" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">AI Factory</text>
+<text x="576" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9aa4af">AI agents develop sixi-scanner</text>
 </svg>
