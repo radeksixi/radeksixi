@@ -26,7 +26,7 @@ Now focused on:
 
 ### Open-source side projects
 
-- **[sixi-scanner](https://github.com/radeksixi/sixi-scanner)** (`v1.9.1`, Go · [PyPI](https://pypi.org/project/sixi-scanner/) / MCP) — Zero-dependency CLI & GitHub Action for wire-level AI agent red-teaming (multi-turn Crescendo, MCP/A2A tool policies, SARIF; [Round 3 benchmark](https://radeksixi.github.io/three-red-team-tools-three-unseen-agents-round-3/)).
+- **[sixi-scanner](https://github.com/radeksixi/sixi-scanner)** (`v1.9.1`, Go · [PyPI](https://pypi.org/project/sixi-scanner/) / MCP) — Zero-dependency CLI & GitHub Action for wire-level AI agent red-teaming (multi-turn Crescendo, MCP/A2A tool policies, `files` audit, SARIF; [Round 3 benchmark](https://radeksixi.github.io/three-red-team-tools-three-unseen-agents-round-3/)).
 - **[laya-as-judge](https://github.com/radeksixi/laya-as-judge)** (`v1.3.0`, Python · [PyPI](https://pypi.org/project/laya-as-judge/) · TypeScript SDK) — Air-gapped zero-output-token Decision, Judge, gateway routing (`ModelRouter`/`ToolRouter`, Envoy gRPC & MCP proxy) and fail-closed `ActionGate` control plane for FastMCP & LangGraph ([HF demo](https://huggingface.co/spaces/rbai86/laya-as-judge-demo)).
 - **[sixi-asi](https://github.com/radeksixi/sixi-asi)** (`v1.0.0`, C++20 / CUDA) — Zero-Python speculative-decoding server for hybrid MoE models on NVIDIA Jetson Thor & DGX Spark.
 
